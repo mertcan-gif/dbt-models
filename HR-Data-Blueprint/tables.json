@@ -1,0 +1,10 @@
+{
+    "necessary_tables": [
+        "dm__hr_kpi_t_dim_employees",
+        "dm__eff_kpi_v_fact_paymentperformance",
+        "dm__eff_kpi_v_fact_reconciliation",
+        "dm__fms_kpi_t_dim_vehicles",
+        "dm__fms_kpi_t_fact_expenses",
+        "dm__hr_kpi_t_dim_hrall"
+    ]
+}
